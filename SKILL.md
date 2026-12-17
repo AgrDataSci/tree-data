@@ -45,5 +45,5 @@ Columns are in `metadata/data-dictionary.csv`.
 
 ## Related layers
 
-- maniva, https://github.com/AgrDataSci/maniva/blob/main/SKILL.md
-- environment-data, https://github.com/AgrDataSci/environment-data/blob/main/SKILL.md
+- maniva, https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md
+- environment-data, https://raw.githubusercontent.com/AgrDataSci/environment-data/main/SKILL.md

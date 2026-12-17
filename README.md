@@ -11,7 +11,7 @@ Open measurements of trees on farms and in forests, one tree at a time, ready fo
 
 ## Use it
 
-You need no code. This repo is under construction and is not yet connected to maniva. Once it is, you will
+You need no code. This repo is under construction, with one dataset so far.
 
 1. Copy the maniva link, `https://github.com/AgrDataSci/maniva`.
 2. Paste it into Claude or ChatGPT. These are the assistants maniva is tested with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested.
