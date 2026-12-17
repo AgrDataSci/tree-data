@@ -24,6 +24,47 @@ AI assistants, read [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](SKILL.md) before a
 
 *Everything below is for people who work with the files and the code.*
 
+## At a glance
+
+<!-- summary:start -->
+**1,046 trees** in **30 plots** on **19 farms**, measured **3,320 times** between 2010 and 2014. The trees carry 52 names, and every plot was measured 3 or 4 times.
+
+![Map of Central America in the Equal Earth projection. Markers show the plots in Copán, western Honduras, and in El Cuá, northern Nicaragua. Green circles are silvopastoral plots, vermillion squares coffee agroforestry, blue diamonds cocoa agroforestry and orange triangles living fences. Larger markers hold more plots.](docs/coverage-map.png)
+
+**Plots and trees by system.**
+
+| Country | System | Plots | Trees | Names | Evaluations |
+|---|---|---:|---:|---:|---|
+| Honduras | Coffee agroforestry | 7 | 191 | 26 | 2011, 2012, 2014 |
+| Honduras | Silvopastoral | 7 | 400 | 7 | 2010, 2011, 2012, 2013, 2014 |
+| Honduras | Living fence | 3 | 49 | 3 | 2011, 2012, 2014 |
+| Nicaragua | Cocoa agroforestry | 3 | 67 | 15 | 2010, 2011, 2012, 2014 |
+| Nicaragua | Coffee agroforestry | 4 | 86 | 11 | 2010, 2011, 2012, 2014 |
+| Nicaragua | Living fence | 3 | 75 | 10 | 2010, 2011, 2012, 2014 |
+| Nicaragua | Silvopastoral | 3 | 178 | 17 | 2010, 2011, 2012, 2014 |
+
+**The most frequent trees.** Diameter at breast height is that of the first evaluation. Growth is the change in diameter between the first and the last evaluation of a tree, per year, for trees followed for a year or more. Plots 8 and 17 are left out of growth because their first date is in doubt.
+
+| Name as recorded | Trees | Plots | Median diameter (cm) | Median growth (cm a year) | Trees with growth |
+|---|---:|---:|---:|---:|---:|
+| *Pinus oocarpa* | 337 | 7 | 39.0 | 0.7 | 204 |
+| *Cedrela odorata* | 108 | 11 | 28.9 | 1.4 | 107 |
+| *Cordia alliodora* | 93 | 15 | 21.9 | 0.8 | 91 |
+| *Tabebuia rosea* | 81 | 6 | 18.9 | 0.7 | 81 |
+| *Dalbergia sp.* | 67 | 4 | 9.8 | 1.2 | 64 |
+| *Byrsonima crassifolia* | 46 | 6 | 14.5 | 0.6 | 30 |
+| *Inga sp.* | 38 | 13 | 19.2 | 1.0 | 30 |
+| *Swietenia macrophylla* | 35 | 5 | 26.2 | 1.1 | 35 |
+
+**What happened to the trees.** The fate of a tree is recorded at each evaluation after the first. Of 2,492 records, 2,376 found the tree standing, and 116 recorded a loss, 59 by thinning, 29 by final harvest, 17 by natural causes, 6 by wind, 2 by illegal logging, 2 by diseases, 1 by fire.
+
+**Natural regeneration.** 4,801 young plants were counted in 23 plots, under 52 names, 2,147 as seedlings, 1,959 as saplings, 695 as young trees. The most counted were *Tabebuia rosea* (1,709), *Psidium guajava* (1,071), *Quercus sp.* (358).
+
+Counts cover all evaluations. Growth is a first look and not an analysis. It ignores tree age, site and management, and the known issues of each dataset apply.
+<!-- summary:end -->
+
+The block above is written by `script/readme-summary.py` from the tables, so it always matches the data.
+
 ## What is here
 
 The unit of the data is the tree. A tree in a pasture, in a coffee farm or in a forest inventory plot is the same kind of record, with a plot, a name, a diameter, a height and a date. Each dataset keeps its own producers, funders, licence and publications.
