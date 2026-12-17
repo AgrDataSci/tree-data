@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "Cite this repo and the publications of each dataset you use."
+title: "tree-data. Open tree-level measurements from farms and forests"
+type: dataset
+authors:
+  - family-names: "de Sousa"
+    given-names: "Kauê"
+    affiliation: "Bioversity International"
+  - family-names: "Detlefsen"
+    given-names: "Guillermo"
+    affiliation: "CATIE"
+  - family-names: "de Melo Virginio Filho"
+    given-names: "Elias"
+    affiliation: "CATIE"
+  - family-names: "Tobar"
+    given-names: "Diego"
+    affiliation: "CATIE"
+  - family-names: "Casanoves"
+    given-names: "Fernando"
+    affiliation: "CATIE"
+repository-code: "https://github.com/AgrDataSci/tree-data"
+license: CC0-1.0
+keywords:
+  - agroforestry
+  - silvopastoral systems
+  - permanent sample plots
+  - timber
+  - Central America
+  - maniva
+references:
+  - type: article
+    title: "Timber yield from smallholder agroforestry systems in Nicaragua and Honduras"
+    authors:
+      - family-names: "de Sousa"
+        given-names: "Kauê F. D."
+      - family-names: "Detlefsen"
+        given-names: "Guillermo"
+      - family-names: "de Melo Virginio Filho"
+        given-names: "Elias"
+      - family-names: "Tobar"
+        given-names: "Diego"
+      - family-names: "Casanoves"
+        given-names: "Fernando"
+    journal: "Agroforestry Systems"
+    volume: 90
+    issue: 2
+    start: 207
+    end: 218
+    year: 2016
+    doi: "10.1007/s10457-015-9846-2"
+  - type: article
+    title: "Population dynamic and management of Pinus oocarpa and Tabebuia rosea within silvopastoral systems in Central America"
+    authors:
+      - family-names: "de Sousa"
+        given-names: "Kauê"
+      - family-names: "Detlefsen"
+        given-names: "Guillermo"
+      - family-names: "Tobar"
+        given-names: "Diego"
+      - family-names: "de Melo Virginio Filho"
+        given-names: "Elias"
+      - family-names: "Casanoves"
+        given-names: "Fernando"
+    journal: "Agroforestry Systems"
+    volume: 91
+    start: 1119
+    end: 1127
+    year: 2017
+    doi: "10.1007/s10457-016-9988-x"
