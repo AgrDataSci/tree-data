@@ -1,0 +1,19 @@
+# tree-data
+
+> Open tree-level measurements from farms and forests, the tree domain of maniva. Under construction. One dataset so far, permanent sample plots in smallholder agroforestry systems of Honduras and Nicaragua, 2010 to 2014 (30 plots, 1,046 trees, 3,320 measurements, natural regeneration, coordinates rounded to about 11 km, CC0 1.0).
+
+Write maniva and tricot in lowercase, always.
+
+## Core files
+
+- [datasets.csv](datasets.csv): index, one row per dataset. Start here.
+- [SKILL.md](SKILL.md): how to load the tables and the rules that avoid wrong answers
+- [AGENTS.md](AGENTS.md): instructions for AI agents
+- [metadata/data-dictionary.csv](metadata/data-dictionary.csv): every column of every table
+- [data/finnfor-agroforestry-hnd-nic/README.md](data/finnfor-agroforestry-hnd-nic/README.md): design, credits and citation of the dataset
+
+## Related layers
+
+- [maniva SKILL.md](https://github.com/AgrDataSci/maniva/blob/main/SKILL.md)
+- [maniva glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md)
+- [environment-data SKILL.md](https://github.com/AgrDataSci/environment-data/blob/main/SKILL.md)

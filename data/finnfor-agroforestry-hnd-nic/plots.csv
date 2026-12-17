@@ -1,0 +1,31 @@
+dataset_id,plot_id,farm_id,country,iso3,region,municipality,system,land_use,plot_shape,plot_area,plot_area_unit,longitude,latitude,altitude_m,n_trees,n_evaluations,date_evaluation_1,date_evaluation_2,date_evaluation_3,date_evaluation_4
+finnfor-agroforestry-hnd-nic,1,1,Honduras,HND,Copán,Copán Ruinas,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.2,14.9,,30,3,2011-03-16,2012-06-22,2014-06-21,
+finnfor-agroforestry-hnd-nic,2,2,Honduras,HND,Copán,Santa Rita de Copán,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.0,14.9,740.0,38,3,2011-05-02,2012-06-19,2014-06-18,
+finnfor-agroforestry-hnd-nic,3,3,Honduras,HND,Copán,Nueva Arcadia,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-88.7,15.1,780.0,24,3,2011-05-20,2012-06-23,2014-06-18,
+finnfor-agroforestry-hnd-nic,4,4,Honduras,HND,Copán,Copán Ruinas,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.2,14.9,860.0,30,3,2011-05-24,2012-06-23,2014-06-21,
+finnfor-agroforestry-hnd-nic,5,5,Honduras,HND,Copán,Copán Ruinas,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.1,15.0,540.0,14,3,2011-06-06,2012-06-22,2014-06-22,
+finnfor-agroforestry-hnd-nic,6,5,Honduras,HND,Copán,Copán Ruinas,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.1,15.0,530.0,37,3,2011-06-06,2012-06-21,2014-06-22,
+finnfor-agroforestry-hnd-nic,7,5,Honduras,HND,Copán,Copán Ruinas,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-89.1,15.0,480.0,18,3,2011-06-08,2012-06-21,2014-06-22,
+finnfor-agroforestry-hnd-nic,8,2,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.0,14.9,780.0,73,3,2010-01-22,2012-06-18,2014-06-19,
+finnfor-agroforestry-hnd-nic,9,6,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.1,14.9,710.0,43,3,2011-03-17,2012-06-20,2014-06-20,
+finnfor-agroforestry-hnd-nic,10,7,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.1,14.9,760.0,37,3,2011-05-09,2012-06-20,2014-06-20,
+finnfor-agroforestry-hnd-nic,11,8,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.0,14.9,800.0,89,3,2011-05-16,2012-06-20,2014-06-20,
+finnfor-agroforestry-hnd-nic,12,3,Honduras,HND,Copán,Nueva Arcadia,Living fence,Pastureland,Line,100.0,m,-88.7,15.1,510.0,14,3,2011-05-20,2012-06-23,2014-06-18,
+finnfor-agroforestry-hnd-nic,13,4,Honduras,HND,Copán,Copán Ruinas,Silvopastoral,Pastureland,Circle,0.5,ha,-89.2,14.9,910.0,47,3,2011-05-23,2012-06-22,2014-06-21,
+finnfor-agroforestry-hnd-nic,14,5,Honduras,HND,Copán,Copán Ruinas,Living fence,Pastureland,Line,100.0,m,-89.1,15.0,510.0,17,3,2011-06-08,2012-06-22,2014-06-22,
+finnfor-agroforestry-hnd-nic,15,5,Honduras,HND,Copán,Copán Ruinas,Living fence,Pastureland,Line,100.0,m,-89.1,15.0,500.0,18,3,2011-06-08,2012-06-22,2014-06-22,
+finnfor-agroforestry-hnd-nic,16,9,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.0,14.9,810.0,55,3,2011-06-22,2012-06-19,2014-06-19,
+finnfor-agroforestry-hnd-nic,17,10,Honduras,HND,Copán,Santa Rita de Copán,Silvopastoral,Pastureland,Circle,0.5,ha,-89.0,14.9,770.0,56,3,2013-05-10,2012-06-19,2014-06-19,
+finnfor-agroforestry-hnd-nic,18,11,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Cocoa agroforestry,Cocoa,Rectangle,0.1,ha,-85.7,13.4,610.0,15,4,2010-11-10,2011-11-13,2012-11-23,2014-07-19
+finnfor-agroforestry-hnd-nic,19,12,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Cocoa agroforestry,Cocoa,Rectangle,0.1,ha,-85.8,13.4,580.0,18,4,2010-11-10,2011-11-13,2012-11-23,2014-07-19
+finnfor-agroforestry-hnd-nic,20,13,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Cocoa agroforestry,Cocoa,Rectangle,0.1,ha,-85.6,13.4,520.0,34,4,2010-11-14,2011-11-15,2012-11-24,2014-07-20
+finnfor-agroforestry-hnd-nic,21,12,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-85.8,13.4,580.0,27,4,2010-11-10,2011-11-12,2012-11-22,2014-07-19
+finnfor-agroforestry-hnd-nic,22,12,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Living fence,Coffee,Line,100.0,m,-85.8,13.4,580.0,38,4,2010-11-10,2011-11-12,2012-11-22,2014-07-19
+finnfor-agroforestry-hnd-nic,23,14,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-85.7,13.3,,15,4,2010-11-11,2011-11-13,2012-11-23,2014-07-18
+finnfor-agroforestry-hnd-nic,24,15,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Living fence,Coffee,Line,100.0,m,-85.7,13.3,,20,4,2010-11-11,2011-11-13,2012-11-23,2014-07-18
+finnfor-agroforestry-hnd-nic,25,16,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-85.7,13.4,600.0,27,4,2010-11-12,2010-11-15,2012-11-23,2014-07-19
+finnfor-agroforestry-hnd-nic,26,17,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Coffee agroforestry,Coffee,Rectangle,0.1,ha,-85.7,13.4,660.0,17,4,2010-11-13,2011-11-14,2012-11-23,2014-07-20
+finnfor-agroforestry-hnd-nic,27,12,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Silvopastoral,Pastureland,Circle,0.5,ha,-85.8,13.4,580.0,34,4,2010-11-09,2011-11-11,2012-11-22,2014-07-19
+finnfor-agroforestry-hnd-nic,28,17,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Silvopastoral,Pastureland,Circle,1.0,ha,-85.7,13.4,630.0,102,4,2010-11-12,2011-11-14,2012-11-22,2014-07-20
+finnfor-agroforestry-hnd-nic,29,18,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Living fence,Pastureland,Line,100.0,m,-85.6,13.4,530.0,17,4,2010-11-14,2011-11-16,2012-11-22,2014-07-20
+finnfor-agroforestry-hnd-nic,30,19,Nicaragua,NIC,"El Cuá, Jinotega",El Cuá,Silvopastoral,Pastureland,Circle,0.5,ha,-85.6,13.4,530.0,42,4,2010-11-14,2011-11-16,2012-11-24,2014-07-20

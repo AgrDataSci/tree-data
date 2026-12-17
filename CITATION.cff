@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Use this entry to cite the repo. If you use the data, cite the papers of each dataset, by the DOI given on its dataset page."
+title: "tree-data. Open tree-level measurements from farms and forests"
+type: dataset
+authors:
+  - family-names: "de Sousa"
+    given-names: "Kauê"
+    affiliation: "Bioversity International"
+repository-code: "https://github.com/AgrDataSci/tree-data"
+license: CC0-1.0
+keywords:
+  - agroforestry
+  - silvopastoral systems
+  - permanent sample plots
+  - trees
+  - forestry
+  - maniva
