@@ -14,6 +14,6 @@ Write maniva and tricot in lowercase, always.
 
 ## Related layers
 
-- [maniva SKILL.md](https://github.com/AgrDataSci/maniva/blob/main/SKILL.md)
-- [maniva glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md)
-- [environment-data SKILL.md](https://github.com/AgrDataSci/environment-data/blob/main/SKILL.md)
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer
+- [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md): plain explanations of the terms used across maniva
+- [environment-data](https://raw.githubusercontent.com/AgrDataSci/environment-data/main/SKILL.md): weather, elevation and soil for the plots, at their approximate location
