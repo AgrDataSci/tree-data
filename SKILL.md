@@ -36,7 +36,7 @@ Columns are in `metadata/data-dictionary.csv`.
 ## Rules that avoid wrong answers
 
 - Per hectare values need the plot area. Living fences are lines of 100 m, with `plot_area_unit` equal to `m`. Never divide by their `plot_area` as if it were hectares. The source publication converted living fences to hectares with a factor of 0.4.
-- For growth per year, divide by the time between the dates of the two evaluations, from `measurements` or from `plots`. A few dates are wrong in the source. The dataset page lists them.
+- For growth per year, divide by the time between the dates of the two evaluations, from `measurements` or from `plots`. Check that the dates of a plot are in order before you use them.
 - A missing measurement is not a dead tree. Read `fate` in `measurements` to know whether a tree was thinned, harvested or died.
 - Volumes are as computed in the source file with the form factor in `trees`. Recompute from diameter and height when you need another method.
 - Names are as recorded in the field. Check them against a taxonomic backbone before joining with trait data.
