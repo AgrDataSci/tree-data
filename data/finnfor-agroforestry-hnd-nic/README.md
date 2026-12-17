@@ -47,7 +47,7 @@ The research was funded by the Ministry of Foreign Affairs of Finland through th
 
 ## How to cite
 
-To cite the data, cite the paper below. This is the recommended citation.
+If you use these data, cite the paper below.
 
 de Sousa KFD, Detlefsen G, de Melo Virginio Filho E, Tobar D, Casanoves F (2016) Timber yield from smallholder agroforestry systems in Nicaragua and Honduras. Agroforestry Systems 90(2):207–218. https://doi.org/10.1007/s10457-015-9846-2
 
@@ -57,4 +57,4 @@ de Sousa K, Detlefsen G, Tobar D, de Melo Virginio Filho E, Casanoves F (2017) P
 
 ## Licence
 
-CC0 1.0. We ask you to cite the paper above.
+CC0 1.0. We ask you to cite the papers above.

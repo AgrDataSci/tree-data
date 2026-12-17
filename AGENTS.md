@@ -9,4 +9,4 @@
 7. Never try to identify a farm or a farmer. Plot and farm numbers are running numbers with no link to names or places.
 8. Read the dataset page before you compute growth or volume from it.
 9. Maps use the Equal Earth projection (EPSG:8857). Figures use colour-blind safe colours, Okabe-Ito for four or more categories, RdBu for diverging and YlGnBu for sequential values.
-10. Cite the recommended paper of each dataset you use, given on its dataset page.
+10. To cite the repo, use `CITATION.cff`. When you use the data, cite the papers of each dataset you used, by the DOI given on its dataset page and in `datasets.csv`.
