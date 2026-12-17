@@ -3,7 +3,8 @@
 <!-- badges: start -->
 [![Project Status: WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![Data licence: CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data licence: CC0 1.0](https://img.shields.io/badge/data-CC0%201.0-lightgrey.svg)](LICENSE-DATA.md)
 <!-- badges: end -->
 
 Open measurements of trees on farms and in forests, one tree at a time, ready for people and AI assistants to use. tree-data is the tree domain of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research.
@@ -91,7 +92,7 @@ The columns are described in [`metadata/data-dictionary.csv`](metadata/data-dict
 
 ## Licence
 
-Data produced by the team are released under [CC0 1.0](LICENSE-DATA.md). Code in `script/` is under the [MIT licence](LICENSE). Datasets from other producers keep their own licence, stated in `datasets.csv`. CC0 carries no legal duty to cite. We ask you to cite as a community norm, so credit reaches the people who measured the trees.
+The repo has two licences. The code and the skills are under the [MIT licence](LICENSE), copyright IPGRI (Bioversity International) / Kauê de Sousa. The data follow the licence of each dataset, stated in [`datasets.csv`](datasets.csv) and in [`LICENSE-DATA.md`](LICENSE-DATA.md). The dataset held today is released under CC0 1.0. CC0 carries no legal duty to cite. We ask you to cite as a community norm, so credit reaches the people who measured the trees.
 
 ## Related
 

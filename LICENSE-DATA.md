@@ -1,9 +1,11 @@
 # Data licence
 
-The data in `data/` produced by the team and the index `datasets.csv` are dedicated to the public domain under the Creative Commons CC0 1.0 Universal Public Domain Dedication.
+Each dataset follows its own data licence, stated in `datasets.csv` and on its dataset page. This file never overrides it.
 
-The full text is at https://creativecommons.org/publicdomain/zero/1.0/legalcode
+| Dataset | Licence |
+|---|---|
+| `finnfor-agroforestry-hnd-nic` | CC0 1.0, released by Kauê de Sousa |
 
-A dataset from another producer keeps the licence stated for it in `datasets.csv` and on its dataset page. This file never overrides it.
+The full text of CC0 1.0 is at https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
-The code in `script/` is under the MIT licence in `LICENSE`.
+The code and the skills of the repo are under the MIT licence in `LICENSE`, copyright IPGRI (Bioversity International) / Kauê de Sousa.
