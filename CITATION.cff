@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite this repo and the publications of each dataset you use."
+message: "To cite the data, cite the recommended paper of the dataset, given on its dataset page."
 title: "tree-data. Open tree-level measurements from farms and forests"
 type: dataset
 authors:

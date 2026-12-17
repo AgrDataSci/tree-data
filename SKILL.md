@@ -10,7 +10,7 @@ tree-data is the tree domain of maniva. Always write maniva and tricot in lowerc
 ## How to answer a question
 
 1. Read `datasets.csv`. It has one row per dataset with countries, years, systems, counts, producer, publications, licence and path.
-2. Read the dataset page (`README.md` in the dataset folder) for the design and the known issues.
+2. Read the dataset page (`README.md` in the dataset folder) for the design and the credits.
 3. Load the three tables of the dataset. Parquet is fastest and CSV holds the same content.
 4. Compute, then report the dataset, plots and evaluations you used and cite its publications.
 

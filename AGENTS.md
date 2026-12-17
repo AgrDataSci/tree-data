@@ -7,6 +7,6 @@
 5. Never invent a DOI, ORCID, licence, funder, coordinate or date. Say it is not recorded.
 6. Use Python by default. Use R only when it is already installed or the user asks for it. R code uses `=` for assignment.
 7. Never try to identify a farm or a farmer. Plot and farm numbers are running numbers with no link to names or places.
-8. Read the known issues of a dataset before you compute growth or volume from it.
+8. Read the dataset page before you compute growth or volume from it.
 9. Maps use the Equal Earth projection (EPSG:8857). Figures use colour-blind safe colours, Okabe-Ito for four or more categories, RdBu for diverging and YlGnBu for sequential values.
-10. Cite the publications of each dataset you use, as listed in `datasets.csv`.
+10. Cite the recommended paper of each dataset you use, given on its dataset page.

@@ -132,7 +132,7 @@ top = trees["name_as_recorded"].value_counts().head(8)
 m = meas.merge(trees[key + ["tree_id", "name_as_recorded"]], on=key + ["tree_id"]).dropna(subset=["dbh_cm", "date"])
 m["date"] = pd.to_datetime(m["date"])
 m = m.sort_values("evaluation")
-DOUBT = [8, 17]  # plots whose first date is in doubt, see the known issues of the dataset
+DOUBT = [8, 17]  # plots whose first date is in doubt
 mg = m[~m["plot_id"].isin(DOUBT)]
 g = mg.groupby(key + ["tree_id"])
 span = g.agg(name=("name_as_recorded", "first"), d0=("dbh_cm", "first"), d1=("dbh_cm", "last"), t0=("date", "first"), t1=("date", "last"))
@@ -167,7 +167,7 @@ if len(regen):
         + ". The most counted were " + ", ".join(f"*{k}* ({n(v)})" for k, v in topr.items()) + "."
     )
     L.append("")
-L.append("Counts cover all evaluations. Growth is a first look and not an analysis. It ignores tree age, site and management, and the known issues of each dataset apply.")
+L.append("Counts cover all evaluations. Growth is a first look and not an analysis. It ignores tree age, site and management.")
 
 block = "<!-- summary:start -->\n" + "\n".join(L) + "\n<!-- summary:end -->"
 readme = Path("README.md")

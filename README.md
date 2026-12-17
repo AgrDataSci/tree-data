@@ -60,7 +60,7 @@ AI assistants, read [`AGENTS.md`](AGENTS.md) and [`SKILL.md`](SKILL.md) before a
 
 **Natural regeneration.** 4,801 young plants were counted in 23 plots, under 52 names, 2,147 as seedlings, 1,959 as saplings, 695 as young trees. The most counted were *Tabebuia rosea* (1,709), *Psidium guajava* (1,071), *Quercus sp.* (358).
 
-Counts cover all evaluations. Growth is a first look and not an analysis. It ignores tree age, site and management, and the known issues of each dataset apply.
+Counts cover all evaluations. Growth is a first look and not an analysis. It ignores tree age, site and management.
 <!-- summary:end -->
 
 The block above is written by `script/readme-summary.py` from the tables, so it always matches the data.
@@ -84,13 +84,17 @@ Every dataset has the same three core tables, as CSV and as Parquet. A dataset c
 
 The columns are described in [`metadata/data-dictionary.csv`](metadata/data-dictionary.csv).
 
-## The first dataset
+## The dataset
 
-`finnfor-agroforestry-hnd-nic` holds the permanent sample plots of the MSc research of Kauê de Sousa at CATIE, within the Finnfor project. Trees were measured in silvopastoral systems, coffee and cocoa farms and living fences of smallholder farmers in Copán (Honduras) and El Cuá (Nicaragua) between 2010 and 2014. The data are behind two publications and were not public before. Plots carry coordinates rounded to about 11 km, every evaluation has its date, and the fate of each tree and the natural regeneration are recorded. See the [dataset page](data/finnfor-agroforestry-hnd-nic/README.md) for the design, the credits and the known issues.
+`finnfor-agroforestry-hnd-nic` holds the permanent sample plots of the MSc research of Kauê de Sousa at CATIE, within the Finnfor project. Trees were measured in silvopastoral systems, coffee and cocoa farms and living fences of smallholder farmers in Copán (Honduras) and El Cuá (Nicaragua) between 2010 and 2014. The data are behind two publications and were not public before. Plots carry coordinates rounded to about 11 km, every evaluation has its date, and the fate of each tree and the natural regeneration are recorded. The repo currently holds two sources of data, the plots of Copán in Honduras and the plots of El Cuá in Nicaragua. See the [dataset page](data/finnfor-agroforestry-hnd-nic/README.md) for the design and the credits.
 
 ## How to cite
 
-Cite the publications of the dataset you use, and this repo. Each dataset page lists its publications. [`CITATION.cff`](CITATION.cff) holds the citation of the repo. A DOI will follow with the first versioned release.
+To cite the data, cite the paper below. This is the recommended citation.
+
+de Sousa KFD, Detlefsen G, de Melo Virginio Filho E, Tobar D, Casanoves F (2016) Timber yield from smallholder agroforestry systems in Nicaragua and Honduras. Agroforestry Systems 90(2):207–218. https://doi.org/10.1007/s10457-015-9846-2
+
+[`CITATION.cff`](CITATION.cff) holds the citation of the repo. A DOI will follow with the first versioned release.
 
 ## Licence
 

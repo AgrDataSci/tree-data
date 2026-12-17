@@ -10,7 +10,7 @@ Write maniva and tricot in lowercase, always.
 - [SKILL.md](SKILL.md): how to load the tables and the rules that avoid wrong answers
 - [AGENTS.md](AGENTS.md): instructions for AI agents
 - [metadata/data-dictionary.csv](metadata/data-dictionary.csv): every column of every table
-- [data/finnfor-agroforestry-hnd-nic/README.md](data/finnfor-agroforestry-hnd-nic/README.md): design, credits and known issues of the first dataset
+- [data/finnfor-agroforestry-hnd-nic/README.md](data/finnfor-agroforestry-hnd-nic/README.md): design, credits and citation of the dataset
 
 ## Related layers
 
