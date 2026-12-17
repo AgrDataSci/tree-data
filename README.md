@@ -34,17 +34,18 @@ Start with [`datasets.csv`](datasets.csv), the index with one row per dataset.
 |---|---|---|---|---|---|---|
 | [`finnfor-agroforestry-hnd-nic`](data/finnfor-agroforestry-hnd-nic/) | Honduras, Nicaragua | 2010 to 2014 | 30 | 1,046 | 3,320 | CC0 1.0 |
 
-Every dataset has the same three tables, as CSV and as Parquet.
+Every dataset has the same three core tables, as CSV and as Parquet. A dataset can add a fourth one for natural regeneration.
 
 - `plots`, one row per plot
 - `trees`, one row per tree
 - `measurements`, one row per tree and evaluation
+- `regeneration`, one row per plot, species, size class and evaluation
 
 The columns are described in [`metadata/data-dictionary.csv`](metadata/data-dictionary.csv).
 
 ## The first dataset
 
-`finnfor-agroforestry-hnd-nic` holds the permanent sample plots of the MSc research of Kauê de Sousa at CATIE, within the Finnfor project. Trees were measured in silvopastoral systems, coffee and cocoa farms and living fences of smallholder farmers in Copán (Honduras) and El Cuá (Nicaragua) between 2010 and 2014. The data are behind two publications and were not public before. See the [dataset page](data/finnfor-agroforestry-hnd-nic/README.md) for the design, the credits and the known issues.
+`finnfor-agroforestry-hnd-nic` holds the permanent sample plots of the MSc research of Kauê de Sousa at CATIE, within the Finnfor project. Trees were measured in silvopastoral systems, coffee and cocoa farms and living fences of smallholder farmers in Copán (Honduras) and El Cuá (Nicaragua) between 2010 and 2014. The data are behind two publications and were not public before. Plots carry coordinates rounded to about 11 km, every evaluation has its date, and the fate of each tree and the natural regeneration are recorded. See the [dataset page](data/finnfor-agroforestry-hnd-nic/README.md) for the design, the credits and the known issues.
 
 ## How to cite
 

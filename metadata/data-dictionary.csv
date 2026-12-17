@@ -10,6 +10,7 @@ datasets,n_plots,number of plots,integer,,
 datasets,n_trees,number of trees,integer,,
 datasets,n_measurements,number of tree measurements with a diameter,integer,,
 datasets,n_taxa,number of distinct names as recorded,integer,,
+datasets,tables,names of the tables of the dataset separated by semicolons,string,,
 datasets,producer,institution and project that produced the data,string,,
 datasets,authors,people credited for the dataset,string,,
 datasets,publications,DOIs of the publications that first used the data separated by semicolons,string,,
@@ -21,16 +22,19 @@ plots,plot_id,running number of the plot within the dataset; it replaces the fie
 plots,farm_id,running number of the farm within the dataset; it replaces the owner name,integer,,
 plots,country,country of the plot,string,,
 plots,iso3,ISO 3166-1 alpha-3 code of the country,string,,
-plots,region,study region of the plot as named in the publications; not the location of the plot,string,,
-plots,system,land-use system derived from land_use and plot_shape; a line is a living fence,string,,Silvopastoral|Coffee agroforestry|Cocoa agroforestry|Living fence
-plots,land_use,land use of the plot as recorded,string,,Pastureland|Coffee|Cocoa
+plots,region,study region of the plot as named in the publications,string,,
+plots,municipality,municipality of the plot,string,,
+plots,system,land-use system of the plot,string,,Silvopastoral|Coffee agroforestry|Cocoa agroforestry|Living fence
+plots,land_use,land use where the plot sits as recorded; a living fence sits in a pasture or a coffee farm,string,,Pastureland|Coffee|Cocoa
 plots,plot_shape,shape of the plot; a line is a linear planting,string,,Circle|Rectangle|Line
 plots,plot_area,size of the plot in the unit of plot_area_unit,number,,
 plots,plot_area_unit,hectares for circles and rectangles and linear metres for lines,string,,ha|m
+plots,longitude,longitude of the plot rounded to one decimal degree (about 11 km) to protect the farm; WGS84,number,degree,
+plots,latitude,latitude of the plot rounded to one decimal degree (about 11 km) to protect the farm; WGS84,number,degree,
+plots,altitude_m,altitude of the plot rounded to 10 m; empty when not recorded,number,m,
 plots,n_trees,number of trees listed in the plot,integer,,
 plots,n_evaluations,number of evaluations with at least one diameter in the plot,integer,,
-plots,date_first_evaluation,date of the first evaluation,date,,
-plots,date_fourth_evaluation,date of the fourth evaluation; empty where the plot had three,date,,
+plots,date_evaluation_1 to date_evaluation_4,date most trees of the plot carry at each evaluation; empty where the plot had no such evaluation,date,,
 trees,dataset_id,identifier of the dataset,string,,
 trees,plot_id,plot of the tree,integer,,
 trees,tree_id,running number of the tree within the dataset; unique,integer,,
@@ -39,16 +43,23 @@ trees,name_as_recorded,scientific name as recorded; empty when the tree was not 
 trees,rank,level of identification,string,,species|genus|unidentified
 trees,timber,whether the species was classed as a timber species,string,,Yes|No
 trees,form_factor,stem form factor used for the volumes,number,,
-trees,fate_at_fourth_evaluation,fate of the tree recorded at the fourth evaluation; empty where the plot had three evaluations,string,,No mortality|Thinning|Natural causes|Final harvest|Diseases|Wind
 measurements,dataset_id,identifier of the dataset,string,,
 measurements,plot_id,plot of the tree,integer,,
 measurements,tree_id,tree measured,integer,,
 measurements,evaluation,order of the evaluation in the plot,integer,,1|2|3|4
-measurements,date,date of the evaluation; recorded for the first and the fourth evaluation only,date,,
+measurements,date,date recorded for the tree at that evaluation; empty when not recorded,date,,
 measurements,diameter_class,diameter class as recorded in steps of 5 cm; CD1 is 5 to 9.9 cm and CD2 is 10 to 14.9 cm; CD0 and CD mark a tree with no diameter at that evaluation,string,,
 measurements,dbh_cm,diameter at breast height; empty when not measured,number,cm,
 measurements,height_total_m,total height; empty when not measured,number,m,
 measurements,height_commercial_m,commercial height; 0 when the tree has no commercial stem,number,m,
-measurements,volume_commercial_m3,commercial volume as computed in the source file,number,m3,
-measurements,volume_total_m3,total volume as computed in the source file,number,m3,
+measurements,volume_commercial_m3,commercial volume as computed in the source file; rounded to four decimals,number,m3,
+measurements,volume_total_m3,total volume as computed in the source file; rounded to four decimals,number,m3,
+measurements,fate,fate of the tree recorded at evaluations 2 to 4; empty at evaluation 1 and when not recorded; Illegal logging stands for the source label Court clandestine,string,,No mortality|Thinning|Final harvest|Natural causes|Wind|Diseases|Fire|Illegal logging
 measurements,measured,whether a diameter was recorded at that evaluation,string,,Yes|No
+regeneration,dataset_id,identifier of the dataset,string,,
+regeneration,plot_id,plot where the regeneration was counted,integer,,
+regeneration,name_as_recorded,scientific name as recorded,string,,
+regeneration,size_class,size class; a seedling is 0.1 to 0.3 m tall and a sapling 0.3 to 1.5 m tall; a young tree is taller with a diameter below 10 cm,string,,Seedling|Sapling|Young tree
+regeneration,evaluation,order of the evaluation in the plot,integer,,1|2|3|4
+regeneration,count,number of plants counted in the plot; 0 is a recorded zero,integer,,
+regeneration,date,date of that evaluation in the plot,date,,

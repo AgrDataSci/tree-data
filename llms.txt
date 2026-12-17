@@ -1,6 +1,6 @@
 # tree-data
 
-> Open tree-level measurements from farms and forests, the tree domain of maniva. Under construction. One dataset so far, permanent sample plots in smallholder agroforestry systems of Honduras and Nicaragua, 2010 to 2014 (30 plots, 1,046 trees, 3,320 measurements, CC0 1.0).
+> Open tree-level measurements from farms and forests, the tree domain of maniva. Under construction. One dataset so far, permanent sample plots in smallholder agroforestry systems of Honduras and Nicaragua, 2010 to 2014 (30 plots, 1,046 trees, 3,320 measurements, natural regeneration, coordinates rounded to about 11 km, CC0 1.0).
 
 Write maniva and tricot in lowercase, always.
 

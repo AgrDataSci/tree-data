@@ -1,1047 +1,1047 @@
-dataset_id,plot_id,tree_id,tree_no,name_as_recorded,rank,timber,form_factor,fate_at_fourth_evaluation
-finnfor-agroforestry-hnd-nic,1,1,1,Syzygium malaccense,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,2,2,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,3,2,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,4,3,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,5,4,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,6,5,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,7,6,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,8,7,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,9,8,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,10,9,Syzygium malaccense,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,11,10,Syzygium malaccense,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,12,11,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,13,12,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,14,13,Annona ambotay,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,15,14,Hieronyma alchorneoides,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,16,15,Symphonia globulifera,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,17,16,Calophyllum brasiliense,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,18,17,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,19,18,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,1,20,18,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,1,21,18,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,1,22,18,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,1,23,19,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,1,24,20,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,25,21,Syzygium malaccense,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,26,22,Symphonia globulifera,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,27,23,Calophyllum brasiliense,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,28,23,Calophyllum brasiliense,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,1,29,24,Syzygium malaccense,species,No,0.5,
-finnfor-agroforestry-hnd-nic,1,30,25,Symphonia globulifera,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,31,1,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,32,2,Bursera simaruba,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,33,3,Nectandra sp.,genus,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,34,4,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,35,5,Clethra occidentalis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,36,6,Clethra occidentalis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,37,7,Zanthoxylum rhoifolium,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,38,8,Byrsonima crassifolia,species,No,0.5,
-finnfor-agroforestry-hnd-nic,2,39,9,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,40,10,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,41,11,Trichospermum sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,42,12,Trichospermum sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,43,13,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,44,14,Bursera simaruba,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,45,15,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,46,16,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,47,17,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,48,18,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,49,19,Clethra occidentalis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,50,20,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,51,21,Clethra occidentalis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,52,22,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,2,53,23,Cochlospermum vitifolium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,2,54,24,Nectandra sp.,genus,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,55,25,Zanthoxylum rhoifolium,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,56,26,Bursera simaruba,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,57,27,Bursera simaruba,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,58,28,Trichospermum sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,59,29,Dalbergia sp.,genus,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,60,30,Zanthoxylum rhoifolium,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,61,31,Trichospermum sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,62,32,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,2,63,33,Trichospermum sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,64,5001,Swietenia humilis,species,No,0.5,
-finnfor-agroforestry-hnd-nic,2,65,5002,Cedrela sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,66,5003,Cordia sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,67,5004,Cedrela sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,2,68,5005,Cordia sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,3,69,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,70,2,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,3,71,3,Platymiscium dimorphandrum,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,72,4,Platymiscium dimorphandrum,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,73,5,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,74,6,Perymenium grande,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,75,7,Perymenium grande,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,76,8,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,77,9,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,78,10,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,79,11,Platymiscium dimorphandrum,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,80,12,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,81,13,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,82,14,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,83,15,Dalbergia sp.,genus,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,84,16,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,85,17,Vitex gaumeri,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,86,18,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,87,19,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,88,20,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,89,21,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,90,22,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,91,23,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,3,92,24,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,93,1,Vitex gaumeri,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,94,2,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,95,3,Citrus sinensis,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,96,4,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,97,5,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,98,6,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,99,7,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,4,100,8,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,101,9,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,102,10,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,103,11,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,104,12,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,105,13,Bursera simaruba,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,106,14,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,107,15,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,108,16,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,109,17,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,110,18,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,111,19,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,112,20,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,113,21,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,114,22,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,115,23,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,116,24,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,117,25,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,118,25,Gliricidia sepium,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,119,26,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,4,120,27,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,4,121,28,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,4,122,29,Inga punctata,species,No,0.5,
-finnfor-agroforestry-hnd-nic,5,123,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,124,2,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,125,3,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,126,4,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,127,5,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,128,6,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,129,7,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,130,8,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,131,9,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,132,10,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,133,11,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,134,12,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,135,13,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,5,136,14,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,137,1,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,138,2,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,139,3,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,140,4,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,141,5,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,142,6,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,143,7,,unidentified,No,0.5,
-finnfor-agroforestry-hnd-nic,6,144,8,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,145,9,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,146,10,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,147,11,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,148,12,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,149,13,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,150,14,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,151,15,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,152,16,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,153,17,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,154,18,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,155,19,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,156,20,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,157,21,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,158,22,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,159,23,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,160,24,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,161,25,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,162,26,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,163,27,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,164,28,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,165,29,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,166,30,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,167,31,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,168,32,Tectona grandis,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,169,33,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,170,34,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,171,35,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,172,36,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,6,173,37,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,174,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,175,2,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,176,3,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,177,4,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,178,5,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,179,6,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,180,7,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,181,8,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,182,9,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,183,10,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,184,11,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,185,12,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,186,13,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,187,14,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,188,15,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,189,16,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,7,190,17,Cordia alliodora,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,7,191,18,Inga sp.,genus,No,0.5,
-finnfor-agroforestry-hnd-nic,8,192,0,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,8,193,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,194,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,195,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,196,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,197,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,198,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,199,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,200,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,201,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,202,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,203,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,204,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,205,13,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,206,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,207,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,208,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,209,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,210,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,211,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,212,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,213,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,214,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,215,23,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,216,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,217,25,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,218,26,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,219,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,220,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,221,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,222,30,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,223,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,224,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,225,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,226,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,227,35,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,228,36,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,229,37,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,230,38,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,231,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,232,40,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,233,41,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,234,42,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,235,43,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,236,44,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,237,45,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,238,46,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,239,47,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,240,48,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,241,49,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,242,50,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,243,51,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,244,52,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,245,53,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,246,54,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,247,55,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,248,56,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,249,57,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,250,58,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,251,59,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,252,60,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,253,61,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,8,254,62,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,255,63,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,256,64,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,257,65,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,258,66,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,259,67,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,260,68,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,261,69,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,262,70,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,263,71,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,8,264,72,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,265,0,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,266,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,267,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,268,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,269,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,270,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,271,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,272,7,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,273,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,274,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,275,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,276,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,277,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,278,13,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,279,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,280,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,281,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,282,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,283,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,284,19,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,285,20,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,286,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,287,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,288,23,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,289,24,,unidentified,No,0.6,
-finnfor-agroforestry-hnd-nic,9,290,25,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,291,26,Vitex gaumeri,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,292,27,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,293,28,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,294,29,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,295,30,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,296,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,297,32,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,298,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,299,34,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,300,35,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,301,36,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,9,302,37,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,303,38,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,304,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,305,40,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,306,41,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,9,307,42,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,308,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,309,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,310,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,311,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,312,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,313,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,314,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,315,8,Cochlospermum vitifolium,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,316,9,Cordia alliodora,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,317,10,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,318,11,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,319,11,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,320,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,321,13,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,322,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,323,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,324,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,325,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,326,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,327,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,328,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,329,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,330,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,331,23,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,332,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,333,25,Cochlospermum vitifolium,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,334,26,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,335,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,336,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,337,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,338,30,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,339,31,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,10,340,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,341,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,342,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,343,35,Quercus sp.,genus,Yes,0.6,
-finnfor-agroforestry-hnd-nic,10,344,36,Cochlospermum vitifolium,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,345,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,346,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,347,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,348,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,349,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,350,6,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,351,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,352,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,353,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,354,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,355,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,356,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,357,13,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,358,14,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,359,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,360,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,361,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,362,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,363,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,364,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,365,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,366,22,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,367,23,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,368,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,369,25,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,370,26,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,371,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,372,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,373,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,374,30,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,375,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,376,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,377,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,378,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,379,35,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,380,36,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,381,37,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,382,37,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,383,38,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,384,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,385,40,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,386,41,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,387,42,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,388,43,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,389,44,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,390,45,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,391,46,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,392,47,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,393,48,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,394,49,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,395,50,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,396,51,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,397,52,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,398,53,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,399,54,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,400,55,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,401,56,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,402,57,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,403,58,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,404,59,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,405,60,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,406,61,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,407,62,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,408,63,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,409,64,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,410,65,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,411,66,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,412,67,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,413,68,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,414,69,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,415,70,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,416,71,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,417,72,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,418,73,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,419,74,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,420,75,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,421,76,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,422,77,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,423,78,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,424,79,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,425,80,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,426,81,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,427,82,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,428,83,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,429,84,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,430,85,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,11,431,86,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,432,87,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,11,433,88,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,12,434,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,435,2,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,436,3,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,437,4,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,438,5,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,439,6,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,440,7,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,441,8,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,442,9,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,443,10,Simarouba amara,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,444,11,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,445,12,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,446,13,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,12,447,14,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,13,448,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,449,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,450,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,451,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,452,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,453,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,454,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,455,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,456,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,457,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,458,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,459,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,460,13,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,461,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,462,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,463,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,464,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,465,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,466,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,467,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,468,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,469,22,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,470,23,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,471,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,472,25,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,473,26,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,474,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,475,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,476,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,477,30,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,478,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,479,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,480,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,481,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,482,35,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,483,36,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,484,37,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,485,38,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,486,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,13,487,40,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,488,41,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,489,42,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,490,43,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,491,44,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,492,45,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,493,46,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,13,494,47,Byrsonima crassifolia,species,No,0.6,
-finnfor-agroforestry-hnd-nic,14,495,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,496,2,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,497,3,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,498,4,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,499,4,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,500,5,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,501,6,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,502,7,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,503,8,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,504,9,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,505,9,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,506,10,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,507,11,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,508,12,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,509,13,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,510,14,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,14,511,15,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,512,1,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,513,2,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,514,3,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,515,4,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,516,5,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,517,6,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,518,7,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,519,8,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,520,9,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,521,10,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,522,11,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,523,12,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,524,12,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,525,13,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,526,14,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,527,15,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,528,16,Cedrela odorata,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,15,529,17,Tabebuia rosea,species,Yes,0.5,
-finnfor-agroforestry-hnd-nic,16,530,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,531,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,532,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,533,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,534,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,535,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,536,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,537,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,538,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,539,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,540,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,541,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,542,13,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,543,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,544,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,545,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,546,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,547,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,548,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,549,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,550,21,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,551,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,552,23,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,553,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,554,25,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,555,26,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,556,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,557,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,558,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,559,30,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,560,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,561,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,562,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,563,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,564,35,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,565,36,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,566,37,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,567,38,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,568,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,569,40,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,570,41,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,571,42,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,572,43,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,573,44,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,574,45,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,575,46,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,576,47,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,577,48,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,578,49,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,579,50,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,580,51,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,581,52,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,582,53,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,583,54,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,16,584,55,,unidentified,No,0.6,
-finnfor-agroforestry-hnd-nic,17,585,1,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,586,2,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,587,3,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,588,4,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,589,5,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,590,6,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,591,7,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,592,8,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,593,9,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,594,10,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,595,11,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,596,12,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,597,13,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,598,14,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,599,15,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,600,16,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,601,17,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,602,18,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,603,19,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,604,20,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,605,21,Inga sp.,genus,No,0.6,
-finnfor-agroforestry-hnd-nic,17,606,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,607,22,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,608,23,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,609,24,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,610,25,,unidentified,No,0.6,
-finnfor-agroforestry-hnd-nic,17,611,26,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,612,27,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,613,28,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,614,29,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,615,30,,unidentified,No,0.6,
-finnfor-agroforestry-hnd-nic,17,616,31,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,617,32,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,618,33,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,619,34,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,620,35,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,621,36,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,622,37,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,623,38,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,624,39,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,625,40,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,626,41,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,627,42,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,628,43,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,629,44,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,630,45,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,631,46,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,632,47,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,633,48,,unidentified,No,0.6,
-finnfor-agroforestry-hnd-nic,17,634,49,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,635,50,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,636,51,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,637,52,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,638,53,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,639,54,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,17,640,55,Pinus oocarpa,species,Yes,0.6,
-finnfor-agroforestry-hnd-nic,18,641,1,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,642,2,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,643,3,Terminalia amazonia,species,Yes,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,18,644,4,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,645,5,Citrus sinensis,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,646,6,Hymenaea courbaril,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,18,647,7,Cinnamomun costaricanum,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,18,648,8,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,649,9,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,650,10,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,651,11,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,652,12,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,653,13,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,654,14,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,18,655,15,Cinnamomun costaricanum,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,19,656,1,Inga sp.,genus,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,19,657,2,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,658,3,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,659,4,Inga sp.,genus,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,19,660,5,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,661,6,Inga sp.,genus,No,0.7,Thinning
-finnfor-agroforestry-hnd-nic,19,662,7,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,663,8,,unidentified,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,19,664,9,,unidentified,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,665,10,,unidentified,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,666,11,Inga sp.,genus,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,19,667,12,Acacia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,668,13,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,669,14,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,670,15,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,671,16,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,672,17,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,19,673,18,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,674,1,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,675,2,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,676,3,Terminalia amazonia,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,677,4,Bombacopsis quinata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,678,5,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,679,6,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,680,7,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,681,8,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,682,9,Cassia sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,683,10,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,684,11,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,685,12,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,686,13,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,687,14,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,688,15,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,689,16,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,690,17,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,691,18,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,692,19,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,693,20,Cinnamomun costaricanum,species,Yes,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,20,694,21,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,695,22,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,696,23,Psidium guajava,species,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,20,697,24,Psidium guajava,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,698,25,Persea americana,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,20,699,26,Persea americana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,700,27,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,701,28,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,702,29,Persea americana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,703,30,Persea americana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,704,31,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,705,32,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,20,706,33,Inga sp.,genus,No,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,20,707,34,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,708,1,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,709,2,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,710,3,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,711,4,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,712,5,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,713,6,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,714,8,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,715,8,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,716,9,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,717,10,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,718,11,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,719,12,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,720,13,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,721,14,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,722,15,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,723,16,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,724,17,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,725,18,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,726,19,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,727,20,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,728,21,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,729,23,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,730,24,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,731,25,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,732,26,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,733,27,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,21,734,28,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,735,1,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,736,2,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,737,3,Psidium guajava,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,738,4,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,739,5,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,740,6,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,741,7,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,742,8,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,743,8,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,744,10,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,745,11,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,746,12,Persea americana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,747,13,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,748,14,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,749,15,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,750,16,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,751,17,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,752,18,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,753,19,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,754,20,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,755,21,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,756,23,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,757,24,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,758,25,Tabebuia rosea,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,22,759,26,Tabebuia rosea,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,22,760,27,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,761,28,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,762,29,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,763,30,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,764,31,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,765,32,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,766,33,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,767,34,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,768,35,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,769,36,Tabebuia rosea,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,22,770,37,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,771,38,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,22,772,39,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,773,1,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,774,2,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,775,3,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,776,4,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,777,5,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,778,6,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,779,7,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,780,8,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,781,8,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,782,10,Mangifera indica,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,783,11,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,784,12,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,785,13,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,786,14,Juglans olanchana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,23,787,15,Citrus nobilis,species,No,0.7,Thinning
-finnfor-agroforestry-hnd-nic,24,788,1,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,789,2,Erythrina sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,790,3,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,791,4,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,792,5,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,793,6,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,794,7,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,795,8,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,796,8,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,797,10,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,798,11,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,799,12,Eucalyptus grandis,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,24,800,13,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,801,14,Eucalyptus grandis,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,24,802,15,Eucalyptus grandis,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,24,803,16,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,804,17,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,805,18,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,806,19,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,24,807,20,Eucalyptus grandis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,808,1,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,809,2,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,810,3,Terminalia amazonia,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,811,4,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,812,5,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,813,6,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,814,7,Cedrela odorata,species,Yes,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,25,815,8,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,816,9,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,817,10,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,818,11,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,819,12,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,820,13,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,821,14,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,822,15,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,823,16,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,824,17,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,825,18,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,826,19,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,827,20,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,828,21,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,829,22,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,830,23,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,831,24,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,832,25,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,833,26,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,25,834,27,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,835,1,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,836,2,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,837,3,Psidium guajava,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,838,4,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,839,5,Citrus sinensis,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,840,6,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,841,7,Swietenia macrophylla,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,842,8,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,843,9,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,844,10,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,845,11,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,846,12,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,847,13,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,848,14,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,849,15,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,850,16,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,26,851,17,Persea americana,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,852,1,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,853,2,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,854,3,Psidium guajava,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,855,4,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,856,5,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,857,6,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,858,7,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,859,8,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,860,8,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,861,9,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,862,10,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,863,11,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,864,12,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,865,13,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,866,14,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,867,15,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,868,16,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,869,17,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,870,18,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,871,19,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,872,20,Inga sp.,genus,No,0.7,Wind
-finnfor-agroforestry-hnd-nic,27,873,21,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,874,22,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,875,23,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,876,24,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,877,25,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,878,26,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,879,27,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,880,28,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,881,29,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,882,30,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,883,31,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,884,32,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,27,885,33,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,886,1,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,887,2,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,888,3,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,889,4,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,890,5,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,891,6,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,892,7,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,893,8,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,894,8,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,895,10,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,896,11,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,897,12,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,898,13,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,899,14,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,900,15,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,901,16,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,902,17,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,903,18,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,904,19,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,905,20,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,906,21,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,907,22,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,908,23,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,909,24,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,910,25,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,911,26,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,912,27,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,913,28,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,914,29,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,915,30,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,916,31,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,917,32,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,918,33,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,919,34,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,920,35,Dalbergia sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,921,36,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,922,37,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,923,38,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,924,39,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,925,40,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,926,41,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,927,42,Dalbergia sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,928,43,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,929,44,Zanthoxylum sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,930,45,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,931,46,Dalbergia sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,932,47,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,933,48,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,934,49,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,935,50,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,936,51,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,937,52,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,938,53,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,939,54,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,940,55,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,941,56,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,942,57,Zanthoxylum sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,943,58,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,944,59,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,945,60,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,946,61,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,947,62,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,948,63,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,949,64,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,950,65,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,951,66,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,952,67,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,953,68,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,954,69,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,955,70,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,956,71,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,957,72,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,958,73,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,959,74,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,960,75,Dalbergia sp.,genus,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,28,961,76,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,962,77,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,963,78,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,964,79,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,965,80,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,966,81,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,967,82,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,968,83,Tabebuia rosea,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,969,84,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,970,85,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,971,86,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,972,87,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,973,88,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,974,89,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,975,90,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,976,91,Zanthoxylum sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,977,92,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,978,93,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,979,94,Dalbergia sp.,genus,Yes,0.7,Natural causes
-finnfor-agroforestry-hnd-nic,28,980,95,Psidium guajava,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,981,96,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,982,97,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,983,98,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,984,99,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,985,100,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,986,101,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,28,987,102,Dalbergia sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,988,1,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,989,2,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,990,3,Terminalia amazonia,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,29,991,4,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,992,5,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,993,6,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,994,7,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,995,8,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,996,8,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,997,10,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,998,11,Eucalyptus camaldulensis,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,29,999,12,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,1000,13,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,1001,14,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,1002,15,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,1003,16,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,29,1004,17,Eucalyptus camaldulensis,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1005,1,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1006,2,,unidentified,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1007,3,Terminalia amazonia,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1008,4,Brosimum alicastrum,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1009,5,Tamarindus indica,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1010,6,,unidentified,No,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1011,7,Tamarindus indica,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1012,8,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1013,8,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1014,10,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1015,11,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1016,12,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1017,13,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1018,14,Cedrela odorata,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1019,15,Terminalia amazonia,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1020,16,Terminalia amazonia,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1021,17,Virola sp.,genus,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1022,18,Terminalia amazonia,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1023,19,Inga sp.,genus,No,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1024,20,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1025,21,Terminalia amazonia,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1026,22,Bursera simaruba,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1027,23,Erythrina sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1028,24,Cordia alliodora,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1029,25,Cordia alliodora,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1030,26,Ficus sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1031,27,Hibiscus elatus,species,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1032,28,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1033,29,Bursera simaruba,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1034,30,Bursera simaruba,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1035,31,Cordia alliodora,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1036,32,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1037,33,Cordia alliodora,species,Yes,0.7,Diseases
-finnfor-agroforestry-hnd-nic,30,1038,34,Cinnamomun costaricanum,species,Yes,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1039,35,Cordia alliodora,species,Yes,0.7,Diseases
-finnfor-agroforestry-hnd-nic,30,1040,36,Spondias mombin,species,Yes,0.7,Thinning
-finnfor-agroforestry-hnd-nic,30,1041,37,Cordia alliodora,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,30,1042,38,Inga sp.,genus,No,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,30,1043,39,Spondias mombin,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,30,1044,40,Inga sp.,genus,No,0.7,No mortality
-finnfor-agroforestry-hnd-nic,30,1045,41,Spondias mombin,species,Yes,0.7,Final harvest
-finnfor-agroforestry-hnd-nic,30,1046,42,Virola sp.,genus,Yes,0.7,Final harvest
+dataset_id,plot_id,tree_id,tree_no,name_as_recorded,rank,timber,form_factor
+finnfor-agroforestry-hnd-nic,11,1,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,2,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,3,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,4,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,5,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,6,6,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,7,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,8,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,9,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,10,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,11,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,12,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,13,13,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,14,14,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,15,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,16,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,17,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,18,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,19,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,20,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,21,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,22,22,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,23,23,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,24,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,25,25,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,26,26,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,27,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,28,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,29,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,30,30,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,31,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,32,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,33,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,34,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,35,35,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,36,36,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,37,37,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,38,37,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,39,38,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,40,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,41,40,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,42,41,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,43,42,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,44,43,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,45,44,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,46,45,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,47,46,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,48,47,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,49,48,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,50,49,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,51,50,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,52,51,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,53,52,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,54,53,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,55,54,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,56,55,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,57,56,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,58,57,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,59,58,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,60,59,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,61,60,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,62,61,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,63,62,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,64,63,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,65,64,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,66,65,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,67,66,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,68,67,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,69,68,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,70,69,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,71,70,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,72,71,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,73,72,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,74,73,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,75,74,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,76,75,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,77,76,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,78,77,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,79,78,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,80,79,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,81,80,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,82,81,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,83,82,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,84,83,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,85,84,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,86,85,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,11,87,86,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,88,87,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,11,89,88,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,1,90,1,Syzygium malaccense,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,91,2,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,92,2,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,93,3,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,94,4,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,95,5,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,96,6,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,97,7,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,98,8,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,99,9,Syzygium malaccense,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,100,10,Syzygium malaccense,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,101,11,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,102,12,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,103,13,Annona ambotay,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,104,14,Hieronyma alchorneoides,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,105,15,Symphonia globulifera,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,106,16,Calophyllum brasiliense,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,107,17,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,108,18,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,1,109,18,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,1,110,18,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,1,111,18,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,1,112,19,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,1,113,20,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,114,21,Syzygium malaccense,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,115,22,Symphonia globulifera,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,116,23,Calophyllum brasiliense,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,117,23,Calophyllum brasiliense,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,1,118,24,Syzygium malaccense,species,No,0.5
+finnfor-agroforestry-hnd-nic,1,119,25,Symphonia globulifera,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,120,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,121,2,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,122,3,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,123,4,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,124,5,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,125,6,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,126,7,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,127,8,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,128,9,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,129,10,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,130,11,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,131,12,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,132,13,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,5,133,14,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,134,1,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,135,2,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,136,3,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,137,4,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,138,5,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,139,6,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,140,7,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,6,141,8,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,142,9,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,143,10,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,144,11,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,145,12,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,146,13,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,147,14,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,148,15,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,149,16,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,150,17,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,151,18,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,152,19,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,153,20,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,154,21,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,155,22,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,156,23,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,157,24,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,158,25,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,159,26,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,160,27,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,161,28,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,162,29,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,163,30,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,164,31,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,165,32,Tectona grandis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,166,33,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,167,34,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,168,35,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,169,36,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,6,170,37,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,171,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,172,2,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,173,3,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,174,4,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,175,5,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,176,6,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,177,7,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,178,8,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,179,9,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,180,10,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,181,11,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,182,12,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,183,13,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,184,14,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,185,15,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,186,16,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,7,187,17,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,7,188,18,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,14,189,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,190,2,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,191,3,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,192,4,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,193,4,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,194,5,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,195,6,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,196,7,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,197,8,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,198,9,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,199,9,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,200,10,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,201,11,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,202,12,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,203,13,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,204,14,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,14,205,15,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,206,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,207,2,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,208,3,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,209,4,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,210,5,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,211,6,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,212,7,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,213,8,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,214,9,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,215,10,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,216,11,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,217,12,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,218,12,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,219,13,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,220,14,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,221,15,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,222,16,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,15,223,17,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,10,224,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,225,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,226,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,227,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,228,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,229,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,230,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,231,8,Cochlospermum vitifolium,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,232,9,Cordia alliodora,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,233,10,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,234,11,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,235,11,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,236,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,237,13,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,238,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,239,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,240,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,241,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,242,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,243,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,244,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,245,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,246,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,247,23,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,248,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,249,25,Cochlospermum vitifolium,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,250,26,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,251,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,252,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,253,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,254,30,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,255,31,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,10,256,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,257,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,258,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,259,35,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,10,260,36,Cochlospermum vitifolium,species,No,0.6
+finnfor-agroforestry-hnd-nic,16,261,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,262,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,263,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,264,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,265,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,266,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,267,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,268,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,269,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,270,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,271,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,272,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,273,13,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,274,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,275,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,276,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,277,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,278,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,279,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,280,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,281,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,282,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,283,23,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,284,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,285,25,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,286,26,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,287,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,288,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,289,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,290,30,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,291,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,292,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,293,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,294,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,295,35,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,296,36,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,297,37,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,298,38,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,299,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,300,40,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,301,41,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,302,42,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,303,43,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,304,44,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,305,45,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,306,46,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,307,47,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,308,48,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,309,49,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,310,50,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,311,51,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,312,52,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,313,53,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,314,54,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,16,315,55,,unidentified,No,0.6
+finnfor-agroforestry-hnd-nic,3,316,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,317,2,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,3,318,3,Platymiscium dimorphandrum,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,319,4,Platymiscium dimorphandrum,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,320,5,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,321,6,Perymenium grande,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,322,7,Perymenium grande,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,323,8,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,324,9,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,325,10,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,326,11,Platymiscium dimorphandrum,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,327,12,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,328,13,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,329,14,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,330,15,Dalbergia sp.,genus,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,331,16,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,332,17,Vitex gaumeri,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,333,18,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,334,19,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,335,20,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,336,21,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,337,22,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,338,23,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,3,339,24,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,12,340,1,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,341,2,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,342,3,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,343,4,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,344,5,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,345,6,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,346,7,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,347,8,Tabebuia rosea,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,348,9,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,349,10,Simarouba amara,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,350,11,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,351,12,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,352,13,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,12,353,14,Cedrela odorata,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,17,354,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,355,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,356,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,357,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,358,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,359,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,360,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,361,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,362,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,363,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,364,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,365,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,366,13,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,367,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,368,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,369,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,370,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,371,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,372,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,373,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,374,21,Inga sp.,genus,No,0.6
+finnfor-agroforestry-hnd-nic,17,375,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,376,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,377,23,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,378,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,379,25,,unidentified,No,0.6
+finnfor-agroforestry-hnd-nic,17,380,26,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,381,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,382,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,383,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,384,30,,unidentified,No,0.6
+finnfor-agroforestry-hnd-nic,17,385,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,386,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,387,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,388,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,389,35,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,390,36,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,391,37,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,392,38,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,393,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,394,40,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,395,41,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,396,42,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,397,43,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,398,44,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,399,45,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,400,46,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,401,47,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,402,48,,unidentified,No,0.6
+finnfor-agroforestry-hnd-nic,17,403,49,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,404,50,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,405,51,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,406,52,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,407,53,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,408,54,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,17,409,55,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,410,0,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,411,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,412,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,413,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,414,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,415,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,416,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,417,7,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,418,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,419,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,420,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,421,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,422,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,423,13,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,424,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,425,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,426,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,427,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,428,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,429,19,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,430,20,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,431,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,432,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,433,23,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,434,24,,unidentified,No,0.6
+finnfor-agroforestry-hnd-nic,9,435,25,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,436,26,Vitex gaumeri,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,437,27,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,438,28,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,439,29,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,440,30,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,441,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,442,32,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,443,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,444,34,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,445,35,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,446,36,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,9,447,37,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,448,38,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,449,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,450,40,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,451,41,Quercus sp.,genus,Yes,0.6
+finnfor-agroforestry-hnd-nic,9,452,42,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,4,453,1,Vitex gaumeri,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,454,2,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,455,3,Citrus sinensis,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,456,4,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,457,5,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,458,6,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,459,7,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,4,460,8,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,461,9,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,462,10,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,463,11,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,464,12,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,465,13,Bursera simaruba,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,466,14,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,467,15,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,468,16,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,469,17,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,470,18,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,471,19,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,472,20,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,473,21,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,474,22,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,475,23,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,476,24,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,477,25,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,478,25,Gliricidia sepium,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,479,26,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,4,480,27,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,4,481,28,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,4,482,29,Inga punctata,species,No,0.5
+finnfor-agroforestry-hnd-nic,13,483,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,484,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,485,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,486,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,487,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,488,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,489,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,490,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,491,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,492,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,493,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,494,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,495,13,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,496,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,497,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,498,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,499,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,500,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,501,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,502,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,503,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,504,22,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,505,23,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,506,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,507,25,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,508,26,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,509,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,510,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,511,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,512,30,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,513,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,514,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,515,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,516,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,517,35,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,518,36,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,519,37,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,520,38,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,521,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,13,522,40,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,523,41,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,524,42,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,525,43,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,526,44,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,527,45,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,528,46,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,13,529,47,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,8,530,0,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,8,531,1,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,532,2,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,533,3,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,534,4,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,535,5,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,536,6,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,537,7,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,538,8,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,539,9,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,540,10,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,541,11,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,542,12,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,543,13,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,544,14,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,545,15,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,546,16,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,547,17,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,548,18,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,549,19,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,550,20,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,551,21,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,552,22,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,553,23,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,554,24,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,555,25,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,556,26,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,557,27,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,558,28,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,559,29,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,560,30,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,561,31,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,562,32,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,563,33,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,564,34,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,565,35,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,566,36,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,567,37,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,568,38,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,569,39,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,570,40,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,571,41,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,572,42,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,573,43,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,574,44,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,575,45,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,576,46,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,577,47,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,578,48,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,579,49,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,580,50,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,581,51,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,582,52,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,583,53,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,584,54,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,585,55,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,586,56,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,587,57,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,588,58,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,589,59,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,590,60,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,591,61,Byrsonima crassifolia,species,No,0.6
+finnfor-agroforestry-hnd-nic,8,592,62,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,593,63,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,594,64,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,595,65,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,596,66,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,597,67,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,598,68,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,599,69,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,600,70,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,601,71,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,8,602,72,Pinus oocarpa,species,Yes,0.6
+finnfor-agroforestry-hnd-nic,2,603,1,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,604,2,Bursera simaruba,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,605,3,Nectandra sp.,genus,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,606,4,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,607,5,Clethra occidentalis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,608,6,Clethra occidentalis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,609,7,Zanthoxylum rhoifolium,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,610,8,Byrsonima crassifolia,species,No,0.5
+finnfor-agroforestry-hnd-nic,2,611,9,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,612,10,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,613,11,Trichospermum sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,614,12,Trichospermum sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,615,13,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,616,14,Bursera simaruba,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,617,15,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,618,16,Inga sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,619,17,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,620,18,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,621,19,Clethra occidentalis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,622,20,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,623,21,Clethra occidentalis,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,624,22,,unidentified,No,0.5
+finnfor-agroforestry-hnd-nic,2,625,23,Cochlospermum vitifolium,species,No,0.5
+finnfor-agroforestry-hnd-nic,2,626,24,Nectandra sp.,genus,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,627,25,Zanthoxylum rhoifolium,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,628,26,Bursera simaruba,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,629,27,Bursera simaruba,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,630,28,Trichospermum sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,631,29,Dalbergia sp.,genus,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,632,30,Zanthoxylum rhoifolium,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,633,31,Trichospermum sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,634,32,Cordia alliodora,species,Yes,0.5
+finnfor-agroforestry-hnd-nic,2,635,33,Trichospermum sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,636,5001,Swietenia humilis,species,No,0.5
+finnfor-agroforestry-hnd-nic,2,637,5002,Cedrela sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,638,5003,Cordia sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,639,5004,Cedrela sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,2,640,5005,Cordia sp.,genus,No,0.5
+finnfor-agroforestry-hnd-nic,30,641,1,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,642,2,,unidentified,No,0.7
+finnfor-agroforestry-hnd-nic,30,643,3,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,644,4,Brosimum alicastrum,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,645,5,Tamarindus indica,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,646,6,,unidentified,No,0.7
+finnfor-agroforestry-hnd-nic,30,647,7,Tamarindus indica,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,648,8,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,649,8,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,650,10,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,651,11,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,652,12,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,653,13,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,654,14,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,655,15,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,656,16,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,657,17,Virola sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,658,18,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,659,19,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,660,20,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,661,21,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,662,22,Bursera simaruba,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,663,23,Erythrina sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,664,24,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,665,25,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,666,26,Ficus sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,667,27,Hibiscus elatus,species,No,0.7
+finnfor-agroforestry-hnd-nic,30,668,28,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,669,29,Bursera simaruba,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,670,30,Bursera simaruba,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,671,31,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,672,32,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,673,33,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,674,34,Cinnamomun costaricanum,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,675,35,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,676,36,Spondias mombin,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,677,37,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,678,38,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,679,39,Spondias mombin,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,680,40,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,30,681,41,Spondias mombin,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,30,682,42,Virola sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,683,1,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,684,2,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,685,3,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,686,4,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,25,687,5,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,688,6,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,689,7,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,690,8,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,691,9,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,692,10,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,693,11,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,694,12,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,695,13,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,696,14,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,697,15,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,698,16,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,699,17,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,700,18,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,701,19,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,702,20,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,703,21,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,704,22,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,705,23,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,706,24,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,707,25,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,708,26,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,25,709,27,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,710,1,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,711,2,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,712,3,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,27,713,4,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,714,5,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,715,6,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,716,7,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,717,8,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,718,8,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,719,9,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,720,10,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,721,11,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,722,12,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,723,13,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,724,14,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,725,15,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,726,16,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,727,17,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,728,18,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,729,19,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,730,20,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,27,731,21,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,732,22,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,733,23,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,734,24,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,735,25,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,736,26,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,737,27,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,738,28,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,739,29,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,740,30,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,741,31,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,742,32,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,27,743,33,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,744,1,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,745,2,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,746,3,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,747,4,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,748,5,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,749,6,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,750,8,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,751,8,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,752,9,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,753,10,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,754,11,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,755,12,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,756,13,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,757,14,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,758,15,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,759,16,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,760,17,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,761,18,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,762,19,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,763,20,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,764,21,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,765,23,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,766,24,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,767,25,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,768,26,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,769,27,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,21,770,28,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,771,1,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,772,2,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,773,3,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,774,4,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,775,5,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,776,6,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,777,7,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,778,8,,unidentified,No,0.7
+finnfor-agroforestry-hnd-nic,19,779,9,,unidentified,No,0.7
+finnfor-agroforestry-hnd-nic,19,780,10,,unidentified,No,0.7
+finnfor-agroforestry-hnd-nic,19,781,11,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,782,12,Acacia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,783,13,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,19,784,14,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,785,15,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,786,16,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,787,17,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,19,788,18,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,789,1,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,790,2,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,791,3,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,22,792,4,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,793,5,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,794,6,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,795,7,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,796,8,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,797,8,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,798,10,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,799,11,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,800,12,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,801,13,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,802,14,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,803,15,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,804,16,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,805,17,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,806,18,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,807,19,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,808,20,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,809,21,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,810,23,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,811,24,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,812,25,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,813,26,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,814,27,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,815,28,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,816,29,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,817,30,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,818,31,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,819,32,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,820,33,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,821,34,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,822,35,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,823,36,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,824,37,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,22,825,38,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,22,826,39,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,827,1,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,828,2,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,829,3,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,830,4,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,831,5,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,832,6,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,833,7,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,834,8,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,835,8,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,836,10,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,837,11,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,838,12,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,839,13,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,840,14,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,841,15,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,842,16,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,843,17,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,844,18,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,845,19,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,846,20,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,847,21,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,848,22,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,849,23,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,850,24,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,851,25,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,852,26,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,853,27,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,854,28,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,855,29,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,856,30,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,857,31,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,858,32,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,859,33,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,860,34,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,861,35,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,862,36,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,863,37,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,864,38,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,865,39,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,866,40,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,867,41,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,868,42,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,869,43,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,870,44,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,871,45,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,872,46,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,873,47,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,874,48,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,875,49,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,876,50,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,877,51,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,878,52,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,879,53,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,880,54,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,881,55,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,882,56,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,883,57,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,884,58,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,885,59,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,886,60,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,887,61,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,888,62,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,889,63,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,890,64,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,891,65,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,892,66,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,893,67,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,894,68,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,895,69,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,896,70,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,897,71,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,898,72,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,899,73,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,900,74,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,901,75,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,902,76,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,903,77,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,904,78,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,905,79,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,906,80,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,907,81,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,908,82,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,909,83,Tabebuia rosea,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,910,84,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,911,85,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,912,86,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,913,87,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,914,88,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,915,89,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,916,90,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,917,91,Zanthoxylum sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,918,92,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,919,93,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,920,94,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,921,95,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,28,922,96,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,923,97,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,924,98,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,925,99,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,926,100,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,927,101,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,28,928,102,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,929,1,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,26,930,2,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,931,3,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,26,932,4,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,933,5,Citrus sinensis,species,No,0.7
+finnfor-agroforestry-hnd-nic,26,934,6,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,935,7,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,936,8,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,937,9,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,26,938,10,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,939,11,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,940,12,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,941,13,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,26,942,14,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,943,15,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,944,16,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,26,945,17,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,946,1,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,947,2,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,948,3,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,949,4,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,950,5,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,951,6,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,952,7,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,953,8,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,954,8,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,955,10,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,956,11,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,957,12,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,958,13,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,959,14,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,960,15,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,961,16,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,29,962,17,Eucalyptus camaldulensis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,963,1,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,964,2,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,965,3,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,966,4,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,23,967,5,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,968,6,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,969,7,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,970,8,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,971,8,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,972,10,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,23,973,11,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,974,12,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,975,13,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,976,14,Juglans olanchana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,23,977,15,Citrus nobilis,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,978,1,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,979,2,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,980,3,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,981,4,Bombacopsis quinata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,982,5,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,983,6,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,984,7,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,985,8,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,986,9,Cassia sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,20,987,10,Dalbergia sp.,genus,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,988,11,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,989,12,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,990,13,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,991,14,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,992,15,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,993,16,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,20,994,17,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,995,18,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,996,19,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,997,20,Cinnamomun costaricanum,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,998,21,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,999,22,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1000,23,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,1001,24,Psidium guajava,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,1002,25,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1003,26,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1004,27,Swietenia macrophylla,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1005,28,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1006,29,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1007,30,Persea americana,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,20,1008,31,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,1009,32,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,20,1010,33,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,20,1011,34,Inga sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,24,1012,1,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1013,2,Erythrina sp.,genus,No,0.7
+finnfor-agroforestry-hnd-nic,24,1014,3,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1015,4,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1016,5,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1017,6,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1018,7,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1019,8,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1020,8,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1021,10,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1022,11,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1023,12,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1024,13,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1025,14,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1026,15,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1027,16,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1028,17,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1029,18,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1030,19,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,24,1031,20,Eucalyptus grandis,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1032,1,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1033,2,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1034,3,Terminalia amazonia,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1035,4,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1036,5,Citrus sinensis,species,No,0.7
+finnfor-agroforestry-hnd-nic,18,1037,6,Hymenaea courbaril,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1038,7,Cinnamomun costaricanum,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1039,8,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1040,9,Cedrela odorata,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1041,10,Mangifera indica,species,No,0.7
+finnfor-agroforestry-hnd-nic,18,1042,11,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1043,12,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1044,13,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1045,14,Cordia alliodora,species,Yes,0.7
+finnfor-agroforestry-hnd-nic,18,1046,15,Cinnamomun costaricanum,species,Yes,0.7

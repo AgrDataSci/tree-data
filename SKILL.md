@@ -27,18 +27,21 @@ d = meas.merge(trees, on=["dataset_id", "plot_id", "tree_id"]).merge(plots, on=[
 
 - `plots` joins to the others by `dataset_id` and `plot_id`.
 - `trees` has one row per tree, with `tree_id` unique within a dataset. `tree_no` is the number written in the field and can repeat within a plot, so never join on it.
-- `measurements` has one row per tree and evaluation. Use rows with `measured` equal to `Yes` for any figure. Rows with `No` record that the tree was listed but has no diameter at that evaluation.
+- `measurements` has one row per tree and evaluation, with the `fate` of the tree from the second evaluation on. Use rows with `measured` equal to `Yes` for any figure. Rows with `No` record that the tree was listed but has no diameter at that evaluation.
+
+- `regeneration` has one row per plot, species, size class and evaluation, with the number of seedlings, saplings and young trees counted. Not every dataset has it. `datasets.csv` lists the tables of each dataset.
 
 Columns are in `metadata/data-dictionary.csv`.
 
 ## Rules that avoid wrong answers
 
 - Per hectare values need the plot area. Living fences are lines of 100 m, with `plot_area_unit` equal to `m`. Never divide by their `plot_area` as if it were hectares. The source publication converted living fences to hectares with a factor of 0.4.
-- Evaluation dates are recorded only for the first and the fourth evaluation. For growth per year, use the dates where both exist. Otherwise use the years in the dataset page and say so.
-- A missing measurement is not a dead tree. The fate of a tree is recorded only at the fourth evaluation, in `fate_at_fourth_evaluation` of `trees`.
+- For growth per year, divide by the time between the dates of the two evaluations, from `measurements` or from `plots`. A few dates are wrong in the source. The dataset page lists them.
+- A missing measurement is not a dead tree. Read `fate` in `measurements` to know whether a tree was thinned, harvested or died.
 - Volumes are as computed in the source file with the form factor in `trees`. Recompute from diameter and height when you need another method.
 - Names are as recorded in the field. Check them against a taxonomic backbone before joining with trait data.
-- The dataset has no coordinates. For climate or soil, use the region of the plot and say the location is approximate.
+- Coordinates are rounded to one decimal degree, about 11 km, to protect the farms. They are good for climate and soil from environment-data, and you must say the location is approximate. Never try to recover the exact place.
+- Regeneration counts are plants per plot. The sampled area is not recorded, so do not turn them into plants per hectare without saying what you assumed.
 
 ## Related layers
 

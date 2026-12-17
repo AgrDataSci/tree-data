@@ -10,7 +10,8 @@ Trees measured again and again in the same plots on smallholder farms, to learn 
 - Farms. Smallholder farms with at least one commercial timber species, selected through the CATIE projects Mesoterra, CAFNET and Finnfor.
 - Plots. Circles of 0.5 ha in pastures, rectangles of 0.1 ha in coffee and cocoa farms, and lines of 100 m in living fences.
 - Evaluations. Four in Nicaragua and three in Honduras. The publications give 2010, 2011, 2012 and 2014 for Nicaragua and 2011, 2012 and 2014 for Honduras.
-- Measurements. Diameter at breast height, total and commercial height, and the volumes computed from them with a form factor. The fate of each tree was recorded at the fourth evaluation.
+- Measurements. Diameter at breast height, total and commercial height, and the volumes computed from them with a form factor. The fate of each tree (alive, thinned, harvested, dead) was recorded from the second evaluation on.
+- Natural regeneration. Seedlings, saplings and young trees counted by species in 23 of the 30 plots at every evaluation, 4,801 plants in all.
 
 | Country | System | Plots | Trees |
 |---|---|---|---|
@@ -30,26 +31,29 @@ The 1,046 trees have 3,320 measurements with a diameter and carry 52 names. *Pin
 - `plots.csv` and `plots.parquet`, one row per plot
 - `trees.csv` and `trees.parquet`, one row per tree
 - `measurements.csv` and `measurements.parquet`, one row per tree and evaluation
+- `regeneration.csv` and `regeneration.parquet`, one row per plot, species, size class and evaluation
 
-Columns are described in [`metadata/data-dictionary.csv`](../../metadata/data-dictionary.csv). The tables are built by [`script/build-finnfor.py`](../../script/build-finnfor.py).
+Columns are described in [`metadata/data-dictionary.csv`](../../metadata/data-dictionary.csv). The tables are built by [`script/build-finnfor.py`](../../script/build-finnfor.py) from the original InfoStat files of the thesis, which only the data holder has.
 
 ## Privacy
 
-Owner names are removed. Plot codes held the owner's initials and are replaced by running numbers. The data hold no coordinates, only the study region.
+Owner names and community names are removed. Plot codes held the owner's initials and are replaced by running numbers. Coordinates are rounded to one decimal degree, about 11 km, and altitude to 10 m.
 
 ## Known issues
 
 Nothing was corrected. Check these before you compute growth or volume.
 
 - The publications report 28 plots and this file holds 30. Nicaragua has one coffee plot and one living fence more than the publications.
-- Dates are recorded for the first and the fourth evaluation only. Two plots in Honduras have a first date outside the season of the others (plot 8 in January 2010 and plot 17 in May 2013).
+- Two plots in Honduras have a first date outside the season of the others (plot 8 in January 2010 and plot 17 in May 2013, which is after its second evaluation). One coffee plot in Nicaragua (plot 25) has its second date five days after the first.
 - Plot 28 is recorded with 1.0 ha, against 0.5 ha for the other pasture plots.
 - A tree number repeats within a plot for 20 rows. Use `tree_id`.
 - Tree 1020 in plot 30 goes from 88 cm to 150 cm in diameter between two evaluations, which looks like a typing error.
 - One measured tree has a total height of 0.
 - 22 trees were not identified and 144 are identified to genus.
 - Names are as recorded and some are old or misspelled, such as *Cinnamomun costaricanum* and *Bombacopsis quinata*.
-- Natural regeneration (seedlings and saplings), stem form and the farmer interviews used in the publications are not in this file.
+- Three plots have no altitude.
+- The area sampled for natural regeneration is not in the source file. Read the counts as plants per plot.
+- Stem form and health, recorded in 2014, and the farmer interviews and financial model of the first publication are not in this dataset.
 
 ## Credits
 
